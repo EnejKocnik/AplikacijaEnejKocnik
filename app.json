@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Aplikacija_EnejKocnik",
-    "slug": "Aplikacija_EnejKocnik",
+    "name": "Projekt-Enej-Kocnik",
+    "slug": "Projekt-Enej-Kocnik",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "aplikacijaenejkocnik",
+    "scheme": "projektenejkocnik",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
